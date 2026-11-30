@@ -1,0 +1,69 @@
+{
+  "activity": "Favoritos",
+  "branch": "feature/favoritos",
+  "date": "2026-10-19",
+  "source": "Mensajes del usuario en el chat para diseño y recorrido nativo; revisión formal de David567rs en GitHub para el criterio 9",
+  "design": {
+    "accepted": true,
+    "quote": "ya revisé el diseño de Favoritos en Expo Go y me gustó. Sigamos con la conexión a la API en la misma rama, manteniendo MVVM y Repository.",
+    "agentObservedDevice": false
+  },
+  "functionalAcceptance": {
+    "acceptedCriteria": 9,
+    "totalCriteria": 9,
+    "status": "9/9 completos: recorrido funcional aceptado por el usuario en Expo Go y revisión formal de David567rs sobre el HEAD final del PR #10",
+    "acceptedCriterionIds": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "pendingCriterionIds": [],
+    "criterionSources": {
+      "1-8": "Confirmaciones del usuario en Expo Go, conservadas abajo; sin observación directa del dispositivo",
+      "9": "Revisión formal APPROVED de David567rs en el PR #10; no representa una nueva prueba nativa"
+    },
+    "confirmations": [
+      {
+        "date": "2026-10-19",
+        "quote": "ya pude guardar, actualizar y quitar favoritos en Expo Go. Sigamos con la prueba del estado vacío.",
+        "context": "Respuesta al recorrido guiado: guardar desde Detalle, ver lista, actualizar, comprobar corazón y quitar",
+        "agentObservedDevice": false
+      },
+      {
+        "date": "2026-10-19",
+        "quote": "apareció «Aún no tienes favoritos», se mantuvo al actualizar y «Explorar catálogo» abrió Catálogo. Sigamos con la prueba de error y reintento.",
+        "context": "Vacío de la cuenta autenticada conservado tras actualizar y navegación al catálogo",
+        "acceptedCriterionIds": [6],
+        "agentObservedDevice": false
+      },
+      {
+        "date": "2026-10-19",
+        "quote": "Amigo, fallaron Quitar y Actualizar sin perder el producto. Reinicié el backend y Reintentar recuperó la lista sin errores. ¿Qué marco en Trello y qué sigue?",
+        "context": "Fallos de eliminación y lectura conservaron el producto; recuperación tras reiniciar la API local y pulsar Reintentar",
+        "acceptedCriterionIds": [7],
+        "agentObservedDevice": false
+      },
+      {
+        "date": "2026-10-19",
+        "quote": "Amigo, el favorito permaneció al reabrir Expo Go, se ocultó al cerrar sesión y volvió al ingresar con la misma cuenta. Abre el PR de Favoritos hacia develop para que David567rs lo revise.",
+        "context": "Recorrido final de reapertura, limpieza al cerrar sesión y recuperación de la colección al ingresar de nuevo con la misma cuenta",
+        "acceptedCriterionIds": [8],
+        "agentObservedDevice": false
+      }
+    ],
+    "formalCodeReview": {
+      "reviewer": "David567rs",
+      "state": "APPROVED",
+      "submittedAt": "2026-10-19T10:01:37Z",
+      "commitSha": "5d08fe0a392f7919c58ca77cf3b6708f899350d7",
+      "url": "https://github.com/David567rs/INHALEX-Movil/pull/10#pullrequestreview-5569892642",
+      "integrationEvidence": "integracion-pr10.json",
+      "acceptedCriterionIds": [9],
+      "newNativeAcceptance": false
+    },
+    "nextTest": null,
+    "nextStage": "Diseño de Bolsa de compras, pendiente de aceptación en Expo Go"
+  },
+  "trello": {
+    "agentReadOrModifiedBoard": false,
+    "userReportedUpdated": true,
+    "source": "El usuario confirmó Trello actualizado tras la integración de Favoritos"
+  },
+  "limitations": ["Aceptación nativa textual del usuario; sin observación directa del teléfono", "Sin capturas nativas ni prueba física de TalkBack", "El criterio 9 procede de revisión formal en GitHub, no de una nueva aceptación nativa", "Aislamiento entre dos cuentas cubierto por pruebas automatizadas, sin confirmación física específica", "El fallo de descarga de imagen remota tiene fallback técnico; sin aceptación física específica de ese escenario"]
+}
